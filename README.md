@@ -11,10 +11,10 @@ I like working where hardware and software meet, from microcontroller firmware a
 
 ### Skills
 
-**Robotics:** ROS 2, SLAM (Cartographer), ArduPilot / Pixhawk, MAVLink / MAVROS, Raspberry Pi
-**Embedded:** Embedded C, PIC18, Arduino, USB HID, I2C, SPI, UART, ADC
-**Digital design:** Verilog HDL, FPGA (Intel Quartus), computer architecture
-**Software and tools:** Python, JavaScript, React, Node.js, MATLAB, SolidWorks, Linux, Git
+- **Robotics:** ROS 2, SLAM (Cartographer), ArduPilot / Pixhawk, MAVLink / MAVROS, Raspberry Pi
+- **Embedded:** Embedded C, PIC18, Arduino, USB HID, I2C, SPI, UART, ADC
+- **Digital design:** Verilog HDL, FPGA (Intel Quartus), computer architecture
+- **Software and tools:** Python, JavaScript, React, Node.js, MATLAB, SolidWorks, Linux, Git
 
 ### Contact
 
